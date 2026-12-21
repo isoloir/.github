@@ -1,30 +1,28 @@
 <p align="center">
-  <a href="https://github.com/ArticleNeuf"><img src="profile/banner.png" width="100%" alt="ArticleNeuf"></a>
+  <a href="https://github.com/Isoloir"><img src="profile/banner.png" width="100%" alt="Isoloir"></a>
 </p>
 
 <h1 align="center">Manifeste</h1>
 
 <p align="center">
-  <em lang="fr">« Chacun a droit au respect de sa vie privée. »</em><br>
-  <em>“Everyone has the right to respect for their private life.”</em><br>
-  <sub><a href="https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e#France">Article 9 of the French Civil Code</a></sub>
+  <em lang="fr">Le code est public. Vos choix restent privés.</em><br>
+  <em>The code is public. Your choices stay private.</em>
 </p>
 
-A film player needs to remember where you stopped. Who else needs to know?
+In French, an *isoloir* is a voting booth. Anyone can see how it works.
+Only you know how you voted.
 
-We named ArticleNeuf after the sentence above. Our apps work with some of the most personal things
-you own, from the records you play on repeat to the route that starts at your front door.
-You can use them without an ArticleNeuf account. We build them without ads or behavioral analytics.
+We build open-source apps for Apple devices with that same idea in mind.
+A film player needs to remember where you stopped. We don’t need to know what you watched.
+You can use every app without an Isoloir account. We build them without ads or behavioral analytics.
 
-## One paragraph at a time
+## The collection
 
-In French, an *alinéa* is a paragraph. Each app adds one to this collection.
+- **01 · [Platine](https://github.com/Isoloir/platine)** — Play music from your DroppedNeedle server. When you listen together on Apple TV, choose whose listening history gets updated.
+- **02 · [Projecteur](https://github.com/Isoloir/projecteur)** — Start a film on your iPad and pick it up on Apple TV. Your Jellyfin server remembers the position for each viewer in the session.
+- **03 · [Sillage](https://github.com/Isoloir/sillage)** — Bring a ride or a dive straight to your iPhone over Bluetooth. Keep your logbook offline or choose to save workouts to Apple Health.
 
-- **Alinéa 01 · [Platine](https://github.com/ArticleNeuf/platine)** — Play music from the DroppedNeedle server you choose. When you listen together, you choose whose listening history gets updated.
-- **Alinéa 02 · [Projecteur](https://github.com/ArticleNeuf/projecteur)** — Pick up a film where you left off. Your Jellyfin server remembers the position for each viewer in the session.
-- **Alinéa 03 · [Sillage](https://github.com/ArticleNeuf/sillage)** — Bring a ride or a dive straight from your device to your iPhone over Bluetooth. You can keep the whole logbook offline.
-
-[Coulisse](https://github.com/ArticleNeuf/coulisse) is the SwiftUI toolkit behind Platine and Projecteur.
+[Coulisse](https://github.com/Isoloir/coulisse) is the SwiftUI toolkit behind Platine and Projecteur.
 It gives both apps a common way to handle profiles, parental controls and playback.
 
 ## Three questions for every feature
@@ -42,14 +40,14 @@ Jellyfin library without connecting Seerr and sync a ride in Sillage without con
 
 ## Check our work
 
-Read the privacy notes for [Platine](https://github.com/ArticleNeuf/platine/blob/main/AppStore/privacy.md#platine--privacy-policy),
-[Projecteur](https://github.com/ArticleNeuf/projecteur/blob/main/AppStore/privacy.md#projecteur--privacy-policy)
-and [Sillage](https://github.com/ArticleNeuf/sillage/blob/main/AppStore/privacy.md#sillage--privacy-policy).
+Read the privacy notes for [Platine](https://github.com/Isoloir/platine/blob/main/AppStore/privacy.md#platine--privacy-policy),
+[Projecteur](https://github.com/Isoloir/projecteur/blob/main/AppStore/privacy.md#projecteur--privacy-policy)
+and [Sillage](https://github.com/Isoloir/sillage/blob/main/AppStore/privacy.md#sillage--privacy-policy).
 Each project includes its source and build instructions. If the code and the explanation disagree,
 please open an issue in the relevant repository. Leave out personal logs, server addresses and tokens.
 
 ## License
 
-ArticleNeuf’s original work in this repository is licensed under the
+The original work in this repository is licensed under the
 [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
 Third-party material retains its original terms.
