@@ -20,7 +20,7 @@ an Isoloir account. Our apps contain no ads or behavioral analytics.
 
 - **01 · [Platine](https://github.com/Isoloir/platine)** — Play music from your DroppedNeedle server. When you listen together on Apple TV, choose whose listening history gets updated.
 - **02 · [Projecteur](https://github.com/Isoloir/projecteur)** — Stream your Jellyfin library over AirPlay or download a film for the train. When you watch together, each viewer keeps their own place.
-- **03 · [Sillage](https://github.com/Isoloir/sillage)** — Bring a ride or a dive straight to your iPhone over Bluetooth. Keep your logbook offline or choose to save workouts to Apple Health.
+- **03 · [Sillage](https://github.com/Isoloir/sillage)** — Bring a ride or a dive straight to your iPhone over Bluetooth. Your logbook works offline. You can also save workouts to Apple Health.
 
 [Coulisse](https://github.com/Isoloir/coulisse) is the SwiftUI toolkit behind Platine and Projecteur.
 It gives both apps a common way to handle profiles, parental controls and playback.
