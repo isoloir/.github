@@ -17,7 +17,7 @@ Use the directory name of the repository for `{{slug}}` and put its 1920 × 456 
 
 {{Show how one native Apple feature improves that experience and what the user controls.}}
 
-[Try the demo](#try-the-demo) · [Privacy](#where-your-data-goes) · [Build from source](#build-from-source)
+[Demo](#try-the-demo) · [Privacy](#where-your-data-goes) · [Build from source](#build-from-source)
 
 ## Try the demo
 
