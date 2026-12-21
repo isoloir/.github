@@ -1,4 +1,4 @@
-// Sur macOS, depuis la racine du dépôt, avec Coulisse dans le même dossier parent.
+// Sur macOS, depuis la racine du dépôt, avec coulisse dans le même dossier parent.
 // swiftc -parse-as-library artwork/isoloir/Isoloir.swift -o /tmp/isoloir
 // /tmp/isoloir ../coulisse/Sources/Coulisse/Resources/SpaceGrotesk.ttf profile
 import AppKit
@@ -100,7 +100,7 @@ private struct Banniere: View {
             Signe().scaleEffect(1.14).position(x: 1798, y: 217)
             HStack(spacing: 0) {
                 Signe().scaleEffect(0.251).frame(width: 253, height: 253)
-                Text(verbatim: "Isoloir")
+                Text(verbatim: "isoloir")
                     .font(.custom("Space Grotesk", fixedSize: taille).weight(.bold))
                     .tracking(-0.045 * taille)
                     .foregroundStyle(rgb(0xFFFDFF))

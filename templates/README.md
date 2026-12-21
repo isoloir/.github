@@ -1,12 +1,13 @@
-# Isoloir README template
+# isoloir README template
 
 Copy the block below into a project's `README.md`. Replace the double braces and their contents.
+Write `{{name}}` in lowercase throughout the README and on the banner. Keep the exact case of file paths and build commands.
 Use the directory name of the repository for `{{slug}}` and put its 1920 × 456 banner in
 [`profile/banners/`](../profile/banners/). Write the French pronunciation in IPA without the surrounding slashes.
 
 ````markdown
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/banners/{{slug}}.png" width="100%" alt="{{name}}">
+  <img src="https://raw.githubusercontent.com/isoloir/.github/main/profile/banners/{{slug}}.png" width="100%" alt="{{name}}">
 </h1>
 
 <p align="center">
@@ -52,8 +53,8 @@ Read the [privacy policy](AppStore/privacy.md#{{slug}}--privacy-policy).
 ---
 
 <p align="center">
-  <a href="https://github.com/Isoloir">Isoloir</a> &nbsp;·&nbsp; {{category}} &nbsp;·&nbsp;
-  <a href="https://github.com/Isoloir/.github#readme">Manifeste</a>
+  <a href="https://github.com/isoloir">isoloir</a> &nbsp;·&nbsp; {{category}} &nbsp;·&nbsp;
+  <a href="https://github.com/isoloir/.github#readme">Manifeste</a>
 </p>
 ````
 
@@ -61,5 +62,5 @@ For a library, use a setup example in place of the demo and link directly to the
 Use the toolkit's role in place of the app category. Keep project-specific sections and credits.
 Check the license, links and commands before publishing.
 
-See [Platine](https://github.com/Isoloir/platine#readme) for an app and
-[Coulisse](https://github.com/Isoloir/coulisse#readme) for a shared SwiftUI package.
+See [platine](https://github.com/isoloir/platine#readme) for an app and
+[coulisse](https://github.com/isoloir/coulisse#readme) for a shared SwiftUI package.
