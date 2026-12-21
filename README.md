@@ -2,24 +2,24 @@
   <a href="https://github.com/Isoloir"><img src="profile/banner.png" width="100%" alt="Isoloir"></a>
 </p>
 
-<h1 align="center">Manifeste</h1>
+# Manifeste
 
-<p align="center">
-  <em lang="fr">Le code est public. Vos choix restent privés.</em><br>
-  <em>The code is public. Your choices stay private.</em>
-</p>
+**Isoloir** <samp>/i.zɔ.lwaʁ/</samp> is French for *voting booth*. Anyone can inspect the booth.
+Only you know how you voted. That’s the idea behind our apps. The code is public.
+Your choices stay private.
 
-In French, an *isoloir* is a voting booth. Anyone can see how it works.
-Only you know how you voted.
+## Native to the Apple ecosystem. Private by design.
 
-We build open-source apps for Apple devices with that same idea in mind.
-A film player needs to remember where you stopped. We don’t need to know what you watched.
-You can use every app without an Isoloir account. We build them without ads or behavioral analytics.
+You can start a film on your iPad and finish it on Apple TV. Your Jellyfin server needs
+to remember where you stopped. We don’t need to know what you watched.
+
+We build open-source apps for iPhone, iPad, Mac and Apple TV. You can use them without
+an Isoloir account. Our apps contain no ads or behavioral analytics.
 
 ## The collection
 
 - **01 · [Platine](https://github.com/Isoloir/platine)** — Play music from your DroppedNeedle server. When you listen together on Apple TV, choose whose listening history gets updated.
-- **02 · [Projecteur](https://github.com/Isoloir/projecteur)** — Start a film on your iPad and pick it up on Apple TV. Your Jellyfin server remembers the position for each viewer in the session.
+- **02 · [Projecteur](https://github.com/Isoloir/projecteur)** — Stream your Jellyfin library over AirPlay or download a film for the train. When you watch together, each viewer keeps their own place.
 - **03 · [Sillage](https://github.com/Isoloir/sillage)** — Bring a ride or a dive straight to your iPhone over Bluetooth. Keep your logbook offline or choose to save workouts to Apple Health.
 
 [Coulisse](https://github.com/Isoloir/coulisse) is the SwiftUI toolkit behind Platine and Projecteur.
@@ -45,6 +45,11 @@ Read the privacy notes for [Platine](https://github.com/Isoloir/platine/blob/mai
 and [Sillage](https://github.com/Isoloir/sillage/blob/main/AppStore/privacy.md#sillage--privacy-policy).
 Each project includes its source and build instructions. If the code and the explanation disagree,
 please open an issue in the relevant repository. Leave out personal logs, server addresses and tokens.
+
+## Repository resources
+
+New projects can start with the [Isoloir README template](templates/README.md).
+The [SwiftUI artwork](artwork/isoloir/Isoloir.swift) generates the profile banner and avatar.
 
 ## License
 
