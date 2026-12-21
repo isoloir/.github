@@ -8,13 +8,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Isoloir/platine" title="Platine"><img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/platine.png" width="52" alt="Platine"></a>&emsp;
-  <a href="https://github.com/Isoloir/projecteur" title="Projecteur"><img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/projecteur.png" width="52" alt="Projecteur"></a>&emsp;
-  <a href="https://github.com/Isoloir/sillage" title="Sillage"><img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/sillage.png" width="52" alt="Sillage"></a>&emsp;
-  <a href="https://github.com/Isoloir/coulisse" title="Coulisse"><img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/coulisse.png" width="52" alt="Coulisse"></a>
+  <a href="https://github.com/Isoloir/platine" title="Platine"><img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/platine.png" width="64" alt="Platine"></a>&emsp;&ensp;
+  <a href="https://github.com/Isoloir/projecteur" title="Projecteur"><img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/projecteur.png" width="64" alt="Projecteur"></a>&emsp;&ensp;
+  <a href="https://github.com/Isoloir/sillage" title="Sillage"><img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/sillage.png" width="64" alt="Sillage"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Isoloir/.github#readme">Manifeste</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Isoloir/coulisse">Kit UI</a> &nbsp;·&nbsp;
   <a href="https://github.com/Isoloir/.github/blob/main/LICENSE">AGPL v3</a>
 </p>

@@ -9,7 +9,9 @@ Use the directory name of the repository for `{{slug}}` and put its 1920 × 456 
   <img src="https://raw.githubusercontent.com/Isoloir/.github/main/profile/banners/{{slug}}.png" width="100%" alt="{{name}}">
 </h1>
 
-**{{name}}** <samp>/{{ipa}}/</samp> · French for *{{meaning}}*
+<p align="center">
+  <strong>{{name}}</strong> <samp>/{{ipa}}/</samp> · French for <em>{{meaning}}</em>
+</p>
 
 {{Describe what someone can do with the app, on which devices and with which service or hardware.}}
 
@@ -39,6 +41,8 @@ Read the [privacy policy](AppStore/privacy.md#{{slug}}--privacy-policy).
 {{Add a working build command from the root of the repository.}}
 ```
 
+{{Include any project-specific notes on build targets, signing or debugging here.}}
+
 ## License and credits
 
 {{name}} is licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
@@ -47,11 +51,14 @@ Read the [privacy policy](AppStore/privacy.md#{{slug}}--privacy-policy).
 
 ---
 
-[Isoloir](https://github.com/Isoloir) · {{number}} · {{category}} · [Manifeste](https://github.com/Isoloir/.github#readme)
+<p align="center">
+  <a href="https://github.com/Isoloir">Isoloir</a> &nbsp;·&nbsp; {{category}} &nbsp;·&nbsp;
+  <a href="https://github.com/Isoloir/.github#readme">Manifeste</a>
+</p>
 ````
 
 For a library, use a setup example in place of the demo and link directly to the API guide and tests.
-Use the toolkit's role in place of the app number and category. Keep project-specific sections and credits.
+Use the toolkit's role in place of the app category. Keep project-specific sections and credits.
 Check the license, links and commands before publishing.
 
 See [Platine](https://github.com/Isoloir/platine#readme) for an app and
